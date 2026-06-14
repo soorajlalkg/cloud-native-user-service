@@ -123,7 +123,7 @@ router.post('/verify-otp', validateVerifyOtpInput, AuthController.verifyOtp);
  *             properties:
  *               email:
  *                 type: string
- *                 example: test@example.com
+ *                 example: user@example.com
  *               password:
  *                 type: string
  *                 example: 123456

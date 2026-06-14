@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: user-management-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: user-management-api
+  template:
+    metadata:
+      labels:
+        app: user-management-api
+    spec:
+      containers:
+        - name: user-management-api
+          image: user-management-api:latest # image version
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
+
+          envFrom:
+            - configMapRef:
+                name: user-management-api-config
+            - secretRef:
+                name: user-management-api-secret
