@@ -11,7 +11,7 @@ This project is used to learn and practice:
 - Containerization with Docker
 - Local AWS simulation using LocalStack
 - CI-style local workflows
-- Kubernetes deployment (🚧 in progress)
+- Kubernetes deployment
 - Cloud-native application structure
 
 ---
@@ -24,7 +24,7 @@ This project is used to learn and practice:
 - Docker
 - dotenv
 - LocalStack
-- Kubernetes (in progress 🚧)
+- Kubernetes
 
 ---
 
@@ -327,5 +327,5 @@ minikube delete
 [x] Kubernetes deployment manifests 
 [x] Service configuration (ClusterIP / NodePort)
 [x] ConfigMaps & Secrets
-- Pod scaling
-- Ingress setup
+[x] Pod scaling
+[x] Ingress setup
