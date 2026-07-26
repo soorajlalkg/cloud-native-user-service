@@ -164,7 +164,7 @@ Use this as DB_HOST in .env.
 
 ---
 
-## ☸️ Kubernetes (In Progress 🚧)
+## ☸️ Kubernetes
 
 This section documents the Kubernetes setup and learning progress for this project.
 
